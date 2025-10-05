@@ -1,0 +1,8 @@
+[package]
+name = "webrunner"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wry = "0.24"
+tokio = { version = "1.0", features = ["full"]}
